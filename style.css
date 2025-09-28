@@ -1,0 +1,187 @@
+.child1{
+   background-image: url(https://en.wikipedia.org/static/images/icons/wikipedia.png);
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position-y: -8px ;
+   width:90px;
+   margin-top: 1%;
+   height: 90px;
+}
+.child2{
+    margin-left: 100px;
+    width:300px;
+    font-size: 20px;
+}
+.child3{
+    margin-left:400px;
+    margin-top: -30px;
+}
+.child4{
+    margin-left:813px;
+    margin-top: -21px;
+}
+.child5{
+    float:right;
+    margin-top:-5%;
+    margin-right:2%;
+    word-spacing: 10px;
+}
+.child6{
+    font-size: 20px;
+    float:left;
+    text-decoration: underline;
+    margin-left: 1%;
+}
+.c1{
+    border:2px solid black;
+    width:40px;
+    font-size: 15px;
+    border-radius: 20px;
+    background-color: beige;
+    float:right;
+    text-align: center;
+}
+.c1:hover{
+    cursor: pointer;
+}
+.child7{
+ display:flex;
+ flex-direction: row;
+font-family: Georgia, 'Times New Roman', Times, serif;
+ margin-top:3%;
+ font-size: 20px;
+
+}
+.p{
+
+    margin-top: 35px;
+    line-height: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+a{
+font-size: 20px;
+}
+.p:hover{
+    scale: 1;
+    cursor: pointer;
+    background-color: aliceblue;
+    
+}
+.child8{
+    border-left: 1px solid black;
+    padding: 2%;
+    margin-left:2%;
+    width:750px;
+}
+.pic1{
+    background-image:url(https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Peahen_in_front_of_displaying_peacock.jpg/500px-Peahen_in_front_of_displaying_peacock.jpg);
+    width:400px;
+    height: 400px;
+    background-repeat: no-repeat;
+    float:left;
+    margin-right:1%;
+}
+.pic2{
+    background-image:url(https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Peafowl_at_the_Taipei_Zoo.jpg/500px-Peafowl_at_the_Taipei_Zoo.jpg);
+    width:300px;
+    height: 200px;
+    background-position-x: -90px;
+    background-position-y:-40px ;
+    float:right;
+}
+.child9{
+    display: flex;
+    flex-direction: column;
+border:2px solid black;
+margin-top:30%;
+border-radius: 4px;
+width:300px;
+height: 900px;
+margin-left: 1%;
+}
+.p1{
+    margin-left: 3%;
+    margin-top: 5%;
+    width:280px;
+    height: 300px;
+    
+}
+.pic3{
+   margin-left:4%;
+    background-image:url(https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/The_Magnificent_Peafowl.jpg/500px-The_Magnificent_Peafowl.jpg);
+}
+.pic4{
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Female_Pefowl_001.jpg/500px-Female_Pefowl_001.jpg);
+}
+.pic5{
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Eggs_of_Peafowl_at_Aravath_Kasaragod.jpg/500px-Eggs_of_Peafowl_at_Aravath_Kasaragod.jpg);
+}
+.pic6{
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Baby_Peacock_%2818131813108%29.jpg/500px-Baby_Peacock_%2818131813108%29.jpg);
+}
+.pic7{
+    background-image:url(https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Peacock-JS.jpg/500px-Peacock-JS.jpg) ;
+background-position-x: -90px;
+height: 300px;
+}
+/* .border{
+    border:1px solid black;
+    margin:1%; */
+.p a{
+    text-decoration: none;
+}
+.p a:hover{
+    cursor: pointer;
+    scale: 1.1;
+}
+.ph{
+    text-align: center;
+    background-color: rgb(247, 235, 219);
+}
+.ph1{
+    font-size: 14px;
+}
+.text1{
+    font-size: 18px;
+    margin-top: 2%;
+    text-align: center;
+    text-decoration: underline;
+}
+.text2{
+    border:1px solid rgb(247, 235, 219);
+    background-color: rgb(247, 235, 219);
+    text-align: center;
+    margin-top: 2%;
+}
+.text3{
+    margin-left:6%;
+    padding-left: 2%x;
+}
+.ph1{
+ border:1px solid rgb(247, 235, 219);
+ width:280px;
+ margin-left: 4%;
+    background-color: rgb(247, 235, 219);;
+    font-size: 18px;
+    text-align: center;
+}
+.ph2{
+ border:1px solid rgb(247, 235, 219);
+ width:280px;
+ margin-left: 4%;
+    background-color: rgb(247, 235, 219);;
+    font-size: 18px;
+    text-align: center;
+}
+.a a{
+    text-decoration: none;
+}
+.a{
+    word-spacing: 20px;
+}
+.child5 a{
+    text-decoration: none;
+}
+.child10{
+    margin-right: 2%;
+}
